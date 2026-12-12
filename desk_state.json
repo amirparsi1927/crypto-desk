@@ -537,54 +537,54 @@
   "dag": "2026-12-12",
   "dag_start": 849.1835268885463,
   "gestopt": true,
-  "laatste_ronde": "2026-12-12 02:55 UTC",
+  "laatste_ronde": "2026-12-12 17:58 UTC",
   "waarde": 849.18,
   "fear_greed": "extreme angst (7/100)",
   "laatste_besluiten": [
     {
       "munt": "BTC/USD",
-      "prijs": 47347.5,
-      "regime": "TREND_NEER",
-      "rsi": 73.2,
+      "prijs": 47888.3,
+      "regime": "TREND_OP",
+      "rsi": 39.8,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
-      "trader": "WACHT",
-      "trader_reden": "geen signaal",
+      "trader": "KOOP",
+      "trader_reden": "meegaan met trend omhoog",
       "besluit": "WACHT",
       "risk_reden": "\ud83d\udea8 noodknop actief"
     },
     {
       "munt": "ETH/USD",
-      "prijs": 1453.5,
-      "regime": "TREND_NEER",
-      "rsi": 68.6,
+      "prijs": 1463.32,
+      "regime": "TREND_OP",
+      "rsi": 31.3,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
-      "trader": "WACHT",
-      "trader_reden": "geen signaal",
+      "trader": "KOOP",
+      "trader_reden": "meegaan met trend omhoog",
       "besluit": "WACHT",
       "risk_reden": "\ud83d\udea8 noodknop actief"
     },
     {
       "munt": "SOL/USD",
-      "prijs": 57.45,
-      "regime": "TREND_NEER",
-      "rsi": 64.4,
+      "prijs": 57.77,
+      "regime": "TREND_OP",
+      "rsi": 26.1,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
-      "trader": "WACHT",
-      "trader_reden": "geen signaal",
+      "trader": "KOOP",
+      "trader_reden": "meegaan met trend omhoog",
       "besluit": "WACHT",
       "risk_reden": "\ud83d\udea8 noodknop actief"
     }
   ],
   "prijzen": {
-    "BTC/USD": 47347.5,
-    "ETH/USD": 1453.5,
-    "SOL/USD": 57.45
+    "BTC/USD": 47888.3,
+    "ETH/USD": 1463.32,
+    "SOL/USD": 57.77
   },
   "historie": [
     {
@@ -4865,6 +4865,10 @@
     },
     {
       "tijd": "2026-12-12 02:55 UTC",
+      "waarde": 849.18
+    },
+    {
+      "tijd": "2026-12-12 17:58 UTC",
       "waarde": 849.18
     }
   ],
