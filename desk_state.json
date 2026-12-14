@@ -534,31 +534,18 @@
     }
   ],
   "piek": 1000.0,
-  "dag": "2026-12-13",
+  "dag": "2026-12-14",
   "dag_start": 849.1835268885463,
   "gestopt": true,
-  "laatste_ronde": "2026-12-13 23:04 UTC",
+  "laatste_ronde": "2026-12-14 10:50 UTC",
   "waarde": 849.18,
-  "fear_greed": "extreme angst (7/100)",
+  "fear_greed": "extreme angst (6/100)",
   "laatste_besluiten": [
     {
       "munt": "BTC/USD",
-      "prijs": 47877.2,
-      "regime": "TREND_OP",
-      "rsi": 44.8,
-      "grok": 0,
-      "grok_reden": "geen data",
-      "sentiment": 1,
-      "trader": "KOOP",
-      "trader_reden": "meegaan met trend omhoog",
-      "besluit": "WACHT",
-      "risk_reden": "\ud83d\udea8 noodknop actief"
-    },
-    {
-      "munt": "ETH/USD",
-      "prijs": 1477.99,
-      "regime": "TREND_OP",
-      "rsi": 50.2,
+      "prijs": 46890.4,
+      "regime": "TREND_NEER",
+      "rsi": 32.3,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -568,10 +555,23 @@
       "risk_reden": "\ud83d\udea8 noodknop actief"
     },
     {
-      "munt": "SOL/USD",
-      "prijs": 57.75,
+      "munt": "ETH/USD",
+      "prijs": 1456.43,
       "regime": "ZIJWAARTS",
-      "rsi": 44.6,
+      "rsi": 24.8,
+      "grok": 0,
+      "grok_reden": "geen data",
+      "sentiment": 1,
+      "trader": "KOOP",
+      "trader_reden": "goedkoop in zijwaartse markt",
+      "besluit": "WACHT",
+      "risk_reden": "\ud83d\udea8 noodknop actief"
+    },
+    {
+      "munt": "SOL/USD",
+      "prijs": 57.28,
+      "regime": "TREND_NEER",
+      "rsi": 34.6,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -582,9 +582,9 @@
     }
   ],
   "prijzen": {
-    "BTC/USD": 47877.2,
-    "ETH/USD": 1477.99,
-    "SOL/USD": 57.75
+    "BTC/USD": 46890.4,
+    "ETH/USD": 1456.43,
+    "SOL/USD": 57.28
   },
   "historie": [
     {
@@ -4877,6 +4877,10 @@
     },
     {
       "tijd": "2026-12-13 23:04 UTC",
+      "waarde": 849.18
+    },
+    {
+      "tijd": "2026-12-14 10:50 UTC",
       "waarde": 849.18
     }
   ],
