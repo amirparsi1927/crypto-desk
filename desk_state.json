@@ -534,18 +534,18 @@
     }
   ],
   "piek": 1000.0,
-  "dag": "2026-12-14",
+  "dag": "2026-12-15",
   "dag_start": 849.1835268885463,
   "gestopt": true,
-  "laatste_ronde": "2026-12-14 10:50 UTC",
+  "laatste_ronde": "2026-12-15 08:30 UTC",
   "waarde": 849.18,
-  "fear_greed": "extreme angst (6/100)",
+  "fear_greed": "extreme angst (5/100)",
   "laatste_besluiten": [
     {
       "munt": "BTC/USD",
-      "prijs": 46890.4,
+      "prijs": 44062.9,
       "regime": "TREND_NEER",
-      "rsi": 32.3,
+      "rsi": 34.9,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -556,22 +556,22 @@
     },
     {
       "munt": "ETH/USD",
-      "prijs": 1456.43,
-      "regime": "ZIJWAARTS",
-      "rsi": 24.8,
+      "prijs": 1365.16,
+      "regime": "TREND_NEER",
+      "rsi": 34.1,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
-      "trader": "KOOP",
-      "trader_reden": "goedkoop in zijwaartse markt",
+      "trader": "WACHT",
+      "trader_reden": "geen signaal",
       "besluit": "WACHT",
       "risk_reden": "\ud83d\udea8 noodknop actief"
     },
     {
       "munt": "SOL/USD",
-      "prijs": 57.28,
+      "prijs": 55.09,
       "regime": "TREND_NEER",
-      "rsi": 34.6,
+      "rsi": 42.1,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -582,9 +582,9 @@
     }
   ],
   "prijzen": {
-    "BTC/USD": 46890.4,
-    "ETH/USD": 1456.43,
-    "SOL/USD": 57.28
+    "BTC/USD": 44062.9,
+    "ETH/USD": 1365.16,
+    "SOL/USD": 55.09
   },
   "historie": [
     {
@@ -4881,6 +4881,10 @@
     },
     {
       "tijd": "2026-12-14 10:50 UTC",
+      "waarde": 849.18
+    },
+    {
+      "tijd": "2026-12-15 08:30 UTC",
       "waarde": 849.18
     }
   ],
