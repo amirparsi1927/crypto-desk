@@ -537,41 +537,41 @@
   "dag": "2026-12-17",
   "dag_start": 849.1835268885463,
   "gestopt": true,
-  "laatste_ronde": "2026-12-17 02:53 UTC",
+  "laatste_ronde": "2026-12-17 09:36 UTC",
   "waarde": 849.18,
   "fear_greed": "extreme angst (8/100)",
   "laatste_besluiten": [
     {
       "munt": "BTC/USD",
-      "prijs": 44701.6,
-      "regime": "ZIJWAARTS",
-      "rsi": 66.9,
+      "prijs": 44935.4,
+      "regime": "TREND_OP",
+      "rsi": 46.7,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
-      "trader": "WACHT",
-      "trader_reden": "geen signaal",
+      "trader": "KOOP",
+      "trader_reden": "meegaan met trend omhoog",
       "besluit": "WACHT",
       "risk_reden": "\ud83d\udea8 noodknop actief"
     },
     {
       "munt": "ETH/USD",
-      "prijs": 1389.14,
-      "regime": "ZIJWAARTS",
-      "rsi": 77.8,
+      "prijs": 1407.57,
+      "regime": "TREND_OP",
+      "rsi": 58.8,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
-      "trader": "WACHT",
-      "trader_reden": "geen signaal",
+      "trader": "KOOP",
+      "trader_reden": "meegaan met trend omhoog",
       "besluit": "WACHT",
       "risk_reden": "\ud83d\udea8 noodknop actief"
     },
     {
       "munt": "SOL/USD",
-      "prijs": 55.12,
-      "regime": "ZIJWAARTS",
-      "rsi": 73.7,
+      "prijs": 56.31,
+      "regime": "TREND_OP",
+      "rsi": 70.8,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -582,9 +582,9 @@
     }
   ],
   "prijzen": {
-    "BTC/USD": 44701.6,
-    "ETH/USD": 1389.14,
-    "SOL/USD": 55.12
+    "BTC/USD": 44935.4,
+    "ETH/USD": 1407.57,
+    "SOL/USD": 56.31
   },
   "historie": [
     {
@@ -4901,6 +4901,10 @@
     },
     {
       "tijd": "2026-12-17 02:53 UTC",
+      "waarde": 849.18
+    },
+    {
+      "tijd": "2026-12-17 09:36 UTC",
       "waarde": 849.18
     }
   ],
