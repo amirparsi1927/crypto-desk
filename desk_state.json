@@ -534,18 +534,31 @@
     }
   ],
   "piek": 1000.0,
-  "dag": "2026-12-18",
+  "dag": "2026-12-19",
   "dag_start": 849.1835268885463,
   "gestopt": true,
-  "laatste_ronde": "2026-12-18 21:03 UTC",
+  "laatste_ronde": "2026-12-19 00:38 UTC",
   "waarde": 849.18,
-  "fear_greed": "extreme angst (10/100)",
+  "fear_greed": "extreme angst (12/100)",
   "laatste_besluiten": [
     {
       "munt": "BTC/USD",
-      "prijs": 45576.0,
-      "regime": "ZIJWAARTS",
-      "rsi": 45.6,
+      "prijs": 46082.3,
+      "regime": "TREND_OP",
+      "rsi": 67.5,
+      "grok": 0,
+      "grok_reden": "geen data",
+      "sentiment": 1,
+      "trader": "KOOP",
+      "trader_reden": "meegaan met trend omhoog",
+      "besluit": "WACHT",
+      "risk_reden": "\ud83d\udea8 noodknop actief"
+    },
+    {
+      "munt": "ETH/USD",
+      "prijs": 1545.12,
+      "regime": "TREND_OP",
+      "rsi": 76.0,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -555,36 +568,23 @@
       "risk_reden": "\ud83d\udea8 noodknop actief"
     },
     {
-      "munt": "ETH/USD",
-      "prijs": 1496.63,
-      "regime": "TREND_OP",
-      "rsi": 47.7,
-      "grok": 0,
-      "grok_reden": "geen data",
-      "sentiment": 1,
-      "trader": "KOOP",
-      "trader_reden": "meegaan met trend omhoog",
-      "besluit": "WACHT",
-      "risk_reden": "\ud83d\udea8 noodknop actief"
-    },
-    {
       "munt": "SOL/USD",
-      "prijs": 57.27,
+      "prijs": 59.2,
       "regime": "TREND_OP",
-      "rsi": 45.5,
+      "rsi": 78.9,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
-      "trader": "KOOP",
-      "trader_reden": "meegaan met trend omhoog",
+      "trader": "WACHT",
+      "trader_reden": "geen signaal",
       "besluit": "WACHT",
       "risk_reden": "\ud83d\udea8 noodknop actief"
     }
   ],
   "prijzen": {
-    "BTC/USD": 45576.0,
-    "ETH/USD": 1496.63,
-    "SOL/USD": 57.27
+    "BTC/USD": 46082.3,
+    "ETH/USD": 1545.12,
+    "SOL/USD": 59.2
   },
   "historie": [
     {
@@ -4933,6 +4933,10 @@
     },
     {
       "tijd": "2026-12-18 21:03 UTC",
+      "waarde": 849.18
+    },
+    {
+      "tijd": "2026-12-19 00:38 UTC",
       "waarde": 849.18
     }
   ],
