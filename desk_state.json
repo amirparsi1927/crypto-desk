@@ -537,15 +537,15 @@
   "dag": "2026-12-28",
   "dag_start": 849.1835268885463,
   "gestopt": true,
-  "laatste_ronde": "2026-12-28 08:46 UTC",
+  "laatste_ronde": "2026-12-28 19:29 UTC",
   "waarde": 849.18,
   "fear_greed": "extreme angst (13/100)",
   "laatste_besluiten": [
     {
       "munt": "BTC/USD",
-      "prijs": 48262.4,
+      "prijs": 48495.0,
       "regime": "TREND_NEER",
-      "rsi": 48.8,
+      "rsi": 49.8,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -556,9 +556,9 @@
     },
     {
       "munt": "ETH/USD",
-      "prijs": 1536.58,
+      "prijs": 1544.71,
       "regime": "TREND_NEER",
-      "rsi": 35.1,
+      "rsi": 56.8,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -569,9 +569,9 @@
     },
     {
       "munt": "SOL/USD",
-      "prijs": 58.69,
+      "prijs": 59.09,
       "regime": "TREND_NEER",
-      "rsi": 40.0,
+      "rsi": 59.9,
       "grok": 0,
       "grok_reden": "geen data",
       "sentiment": 1,
@@ -582,9 +582,9 @@
     }
   ],
   "prijzen": {
-    "BTC/USD": 48262.4,
-    "ETH/USD": 1536.58,
-    "SOL/USD": 58.69
+    "BTC/USD": 48495.0,
+    "ETH/USD": 1544.71,
+    "SOL/USD": 59.09
   },
   "historie": [
     {
@@ -5101,6 +5101,10 @@
     },
     {
       "tijd": "2026-12-28 08:46 UTC",
+      "waarde": 849.18
+    },
+    {
+      "tijd": "2026-12-28 19:29 UTC",
       "waarde": 849.18
     }
   ],
